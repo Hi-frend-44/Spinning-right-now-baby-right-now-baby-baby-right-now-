@@ -1,0 +1,2 @@
+# Spinning-right-now-baby-right-now-baby-baby-right-now-
+Hi so.. I liked to continu, ahem, 🍓💤 my fav characters are sprout, azure, bassis, and astro☀️//~  I'm an artist or maybe a dancer. I AM not confident going in front so I'm a shy person😳- ok no. I HATED doublefedora as well and yes I respect the ship but yeah I do not like it😭💔 that's all as welll hope u read this all if ur not lazy like me🌙🎶
